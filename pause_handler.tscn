@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://cvmm1d5efny1l"]
+
+[ext_resource type="Script" uid="uid://25kpmni1pfr6" path="res://pause_handler.gd" id="1_be3lg"]
+
+[node name="PauseHandler" type="Node" unique_id=1911595962]
+process_mode = 3
+script = ExtResource("1_be3lg")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1433373824]

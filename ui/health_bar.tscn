@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://bb3ka20mpfkj1"]
+
+[ext_resource type="Script" uid="uid://dvthhj0pa34fd" path="res://ui/health_bar.gd" id="1_1w8tp"]
+[ext_resource type="Texture2D" uid="uid://d2nasjsvj0ksj" path="res://ui/heart_ui_full.png" id="1_rwxrv"]
+[ext_resource type="Texture2D" uid="uid://dca5baaubhnik" path="res://ui/heart_ui_empty.png" id="2_prk0l"]
+
+[node name="HealthBar" type="TextureRect" unique_id=783427270]
+offset_right = 15.0
+offset_bottom = 12.0
+script = ExtResource("1_1w8tp")
+
+[node name="EmptyHeart" type="TextureRect" parent="." unique_id=1294261732]
+layout_mode = 0
+offset_right = 15.0
+offset_bottom = 12.0
+texture = ExtResource("2_prk0l")
+stretch_mode = 1
+
+[node name="FullHeart" type="TextureRect" parent="." unique_id=303750212]
+layout_mode = 0
+offset_right = 15.0
+offset_bottom = 11.0
+texture = ExtResource("1_rwxrv")
+expand_mode = 1
+stretch_mode = 1

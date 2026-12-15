@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://ot3x63wste26"]
+
+[ext_resource type="Script" uid="uid://431ynoyvh2hr" path="res://world/grass.gd" id="1_6gvtj"]
+[ext_resource type="Texture2D" uid="uid://23mqji442d5c" path="res://world/grass.png" id="1_44d1o"]
+[ext_resource type="Script" uid="uid://clgusqkgk5lso" path="res://damage_boxes/hurtbox.gd" id="3_aervy"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ckajq"]
+size = Vector2(18, 18)
+
+[node name="Grass" type="Node2D" unique_id=1906199714]
+script = ExtResource("1_6gvtj")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2076538936]
+texture = ExtResource("1_44d1o")
+
+[node name="Hurtbox" type="Area2D" parent="." unique_id=867047722]
+script = ExtResource("3_aervy")
+metadata/_custom_type_script = "uid://clgusqkgk5lso"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hurtbox" unique_id=319126125]
+shape = SubResource("RectangleShape2D_ckajq")

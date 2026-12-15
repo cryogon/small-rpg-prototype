@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="Stats" format=3 uid="uid://dklrnf7t2b4sy"]
+
+[ext_resource type="Script" uid="uid://b4tpu8ef2iqhw" path="res://stats.gd" id="1_8g61y"]
+
+[resource]
+script = ExtResource("1_8g61y")
+health = 5
+max_health = 5
+metadata/_custom_type_script = "uid://b4tpu8ef2iqhw"
